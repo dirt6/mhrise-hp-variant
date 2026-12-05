@@ -1,0 +1,15 @@
+# 交付压缩包（由源码重新打包，不入库）
+dist/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 游戏资源：红瑶本体是付费内容，绝不提交
+natives/
+*.mesh.*
+*.tex.*
+*.mdf2.*
+*.chain.*
+*.pak
+*.zip
